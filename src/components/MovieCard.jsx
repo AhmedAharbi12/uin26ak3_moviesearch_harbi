@@ -1,12 +1,11 @@
 import { Link } from "react-router-dom"
 
 export default function MovieCard({ movie }) {
-
-  const slug = movie.Title.replaceAll(" ", "-")
+  const id = movie.imdbID
 
   return (
     <article>
-      <Link to={`/${slug}`}>
+      <Link to={`/movie/${id}`}>
         <header>
           <h2>{movie.Title}</h2>
         </header>

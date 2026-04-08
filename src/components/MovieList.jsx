@@ -2,10 +2,12 @@ import MovieCard from "./MovieCard"
 
 export default function MovieList({ movies }) {
   return (
-    <section>
-      {movies.map((movie) => {
-        return <MovieCard key={movie.imdbID} movie={movie} />
-      })}
-    </section>
+    <ul>
+      {movies.map((movie) => (
+        <li key={movie.imdbID}>
+          <MovieCard movie={movie} />
+        </li>
+      ))}
+    </ul>
   )
 }
